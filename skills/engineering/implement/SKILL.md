@@ -1,6 +1,6 @@
 ---
 name: implement
-description: "Implement a piece of work based on a spec or set of tickets."
+description: "Implementation step of /council:implement-loop: build one ticket test-first, review it and commit it. Use only when that loop calls it by name."
 ---
 
 Implement the work described by the user in the spec or tickets.
