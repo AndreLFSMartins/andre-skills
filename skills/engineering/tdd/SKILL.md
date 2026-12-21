@@ -1,6 +1,6 @@
 ---
 name: tdd
-description: Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests.
+description: "Test-first step of /council:implement-loop. Use only when that loop or andre-skills:implement calls it. For any other test-first work, use mattpocock-skills:tdd."
 ---
 
 # Test-Driven Development
